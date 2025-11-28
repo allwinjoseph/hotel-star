@@ -1,0 +1,42 @@
+ul, li { list-style: none; }
+
+.wrap {
+  width: 800px;
+  height: 270px;
+  position: relative;
+  margin: 30px auto;
+  overflow: hidden;
+}
+
+.gg_btn {
+  overflow: hidden;
+  cursor: pointer;
+  position: absolute;
+}
+
+.gg_left { background: url(img/btn_l.png) no-repeat center center; }
+
+.gg_right {
+  background: url(img/btn_r.png) no-repeat center center;
+  right: 0px;
+}
+
+.wrap ul {
+  width: 800px;
+  height: 270px;
+}
+
+.wrap ul li { position: absolute; }
+
+.wrap #wrap
+{
+
+  data-setting='{
+      "width":1000,
+      "heihgt":270,
+      "firstPicWidth":640,
+      "firstPicHeight":270,
+      "scale":0.9,
+      "speed":500
+     }'
+}
